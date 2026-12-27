@@ -1,4 +1,4 @@
-const prefix='pcbee:'+self.registration.scope+':',version=prefix+'1.4.0';
+const prefix='pcbee:'+self.registration.scope+':',version=prefix+'1.5.0';
 const root=self.registration.scope;
 const paths=['index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'].map(n=>root+n);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
